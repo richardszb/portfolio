@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 
 type Lang = 'en' | 'hu';
 
@@ -565,6 +566,7 @@ export default function App() {
                     </main>
                 </div>
             </div>
+            <Analytics />
         </div>
     );
 }
